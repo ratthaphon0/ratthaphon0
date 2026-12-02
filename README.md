@@ -17,6 +17,13 @@ I study Digital Science and Technology at Kasetsart University, Sriracha Campus 
   <a href="https://github.com/ratthaphon0?tab=repositories"><img src="./assets/buttons/public-repositories.png" width="96" height="28" alt="GitHub repositories"></a>
 </p>
 
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/dividers/section-mobile.png">
+    <img src="./assets/dividers/section.png" width="100%" height="18" alt="">
+  </picture>
+</p>
+
 ## Selected work
 
 ### AFD-Care
@@ -42,6 +49,13 @@ The screenshot documents the prototype interface. Independent results for offlin
 
 </details>
 
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/dividers/project-mobile.png">
+    <img src="./assets/dividers/project.png" width="100%" height="22" alt="">
+  </picture>
+</p>
+
 ### KuConfer · IWEAYR-20
 
 **Conference website · 19–22 January 2027**
@@ -50,6 +64,13 @@ I built API integrations and health checks, configured backend services, and doc
 
 <p>
   <a href="https://iweayr.sci.src.ku.ac.th/"><img src="./assets/buttons/conference.png" width="167" height="28" alt="Conference site for IWEAYR-20"></a>
+</p>
+
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/dividers/project-mobile.png">
+    <img src="./assets/dividers/project.png" width="100%" height="22" alt="">
+  </picture>
 </p>
 
 ### Matchanu
@@ -65,6 +86,13 @@ Our team built Matchanu to measure dissolved oxygen, pH, temperature and turbidi
   <a href="https://sci.src.ku.ac.th/?p=17314"><img src="./assets/buttons/matchanu-award.png" width="150" height="28" alt="Award report for Matchanu"></a>
 </p>
 
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/dividers/project-mobile.png">
+    <img src="./assets/dividers/project.png" width="100%" height="22" alt="">
+  </picture>
+</p>
+
 ### SmartSign
 
 **National finalist · Startup Thailand League 2026**
@@ -75,6 +103,13 @@ Our team built an AI sign language interpreter that turns text or speech into si
 
 <p>
   <a href="https://sci.src.ku.ac.th/?p=16675"><img src="./assets/buttons/smartsign.png" width="165" height="28" alt="Finalist report for SmartSign"></a>
+</p>
+
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/dividers/project-mobile.png">
+    <img src="./assets/dividers/project.png" width="100%" height="22" alt="">
+  </picture>
 </p>
 
 ### Duriya
@@ -89,6 +124,13 @@ I helped build a Flutter prototype for Thai music students. It sends recorded WA
   <a href="https://ratthaphon0.github.io/#duriya"><img src="./assets/buttons/duriya.png" width="96" height="28" alt="Duriya project"></a>
 </p>
 
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/dividers/section-mobile.png">
+    <img src="./assets/dividers/section.png" width="100%" height="18" alt="">
+  </picture>
+</p>
+
 ## Browse the code
 
 ### Smart Canteen
@@ -99,6 +141,8 @@ A seat-occupancy detection prototype with a React dashboard, FastAPI backend and
   <a href="https://github.com/ratthaphon0/SmartCanteen-proj"><img src="./assets/buttons/smart-canteen.png" width="97" height="28" alt="Source for Smart Canteen"></a>
 </p>
 
+<p><picture><img src="./assets/dividers/entry.png" width="218" height="8" alt=""></picture></p>
+
 ### Thai Tourism Dashboard
 
 An interactive view of hotel occupancy across Thailand’s 77 provinces from 2019 to 2023.
@@ -108,6 +152,8 @@ An interactive view of hotel occupancy across Thailand’s 77 provinces from 201
   <a href="https://github.com/ratthaphon0/thai-tourism-dashboard"><img src="./assets/buttons/tourism-source.png" width="97" height="28" alt="Source for Thai Tourism Dashboard"></a>
 </p>
 
+<p><picture><img src="./assets/dividers/entry.png" width="218" height="8" alt=""></picture></p>
+
 ### AsixfShop
 
 A PHP and MySQL storefront with a cart, checkout and product management.
@@ -116,12 +162,21 @@ A PHP and MySQL storefront with a cart, checkout and product management.
   <a href="https://github.com/ratthaphon0/shopping-website"><img src="./assets/buttons/shop.png" width="97" height="28" alt="Source for AsixfShop"></a>
 </p>
 
+<p><picture><img src="./assets/dividers/entry.png" width="218" height="8" alt=""></picture></p>
+
 ### Portfolio site
 
 Source for the site and project write-ups.
 
 <p>
   <a href="https://github.com/ratthaphon0/ratthaphon0.github.io"><img src="./assets/buttons/portfolio-source.png" width="133" height="28" alt="Site source for the portfolio"></a>
+</p>
+
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/dividers/section-mobile.png">
+    <img src="./assets/dividers/section.png" width="100%" height="18" alt="">
+  </picture>
 </p>
 
 ## Tools I use
@@ -167,6 +222,13 @@ Source for the site and project write-ups.
   <img src="./assets/tool-linux.svg" width="36" height="36" loading="lazy" alt="Linux" title="Linux">
   <img src="./assets/tool-git.svg" width="36" height="36" loading="lazy" alt="Git" title="Git">
   <img src="./assets/tool-gitlab.svg" width="36" height="36" loading="lazy" alt="GitLab" title="GitLab">
+</p>
+
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/dividers/section-mobile.png">
+    <img src="./assets/dividers/section.png" width="100%" height="18" alt="">
+  </picture>
 </p>
 
 ## GitHub activity

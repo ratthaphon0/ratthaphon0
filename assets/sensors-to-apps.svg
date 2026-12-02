@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="94" viewBox="0 0 420 94" role="img" aria-labelledby="title">
+  <title id="title">From sensors to apps</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .typing-mask, .cursor { animation: type-in 1.6s steps(20, end) both; }
+    }
+    @keyframes type-in {
+      from { transform: translateX(-245px); }
+      to { transform: translateX(0); }
+    }
+  </style>
+  <defs>
+    <clipPath id="typed">
+      <rect class="typing-mask" x="45" y="25" width="246" height="46"/>
+    </clipPath>
+    <clipPath id="window">
+      <rect x="1" y="1" width="418" height="92" rx="13"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#window)">
+    <path fill="#15212F" d="M0 0h420v94H0z"/>
+    <path fill="#1C3145" d="M307 0h113v94H307z"/>
+    <path stroke="#45617C" d="M307.5 0v94"/>
+    <path d="M21 42l6 5-6 5" fill="none" stroke="#8FC0F3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="45" y="55" textLength="240" lengthAdjust="spacingAndGlyphs" clip-path="url(#typed)"
+      fill="#F2F7FC" font-family="ui-monospace, DejaVu Sans Mono, monospace" font-size="21" font-weight="600">From sensors to apps</text>
+    <rect class="cursor" x="291" y="39" width="3" height="18" rx="1" fill="#8FC0F3"/>
+
+    <!-- Water, probe, and an original otter mascot for the field projects. -->
+    <path d="M314 72h18m-11 9h22m44-7h23m-16 9h13M394 21h10m-5-5v10"
+      fill="none" stroke="#7297B9" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M345 72c-9 1-16 6-18 11 9 1 17 0 23-5"
+      fill="#9D7053" stroke="#102135" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M344 63c4-8 11-11 19-11 13 0 22 9 22 19 0 9-7 13-21 13-13 0-23-4-23-12 0-3 1-6 3-9z"
+      fill="#A9CAE8" stroke="#102135" stroke-width="2"/>
+    <path d="M351 65l13 12 15-13"
+      fill="none" stroke="#507BA1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M345 42c-9 0-12-12-6-16 4-3 8-1 10 3m30-1c2-5 7-6 11-3 5 4 1 13-4 14"
+      fill="#BD8C67" stroke="#102135" stroke-width="2"/>
+    <path d="M342 32c1-1 3-1 5 0m35 0c2-2 4-2 6-1"
+      fill="none" stroke="#75503C" stroke-width="2" stroke-linecap="round"/>
+    <path d="M342 44c0-13 11-23 23-23 13 0 23 10 23 23 0 13-9 21-23 21s-23-8-23-21z"
+      fill="#BD8C67" stroke="#102135" stroke-width="2"/>
+    <path d="M347 51c0-6 6-10 12-8 2 0 4 2 6 2s4-2 7-2c7-2 12 2 12 8 0 8-8 12-19 12s-18-4-18-12z"
+      fill="#F3D8AB"/>
+    <path d="M354 40v2m22-2v2" stroke="#1A2330" stroke-width="3" stroke-linecap="round"/>
+    <path d="M361 48q4-3 8 0-1 4-4 4t-4-4z" fill="#28303A"/>
+    <path d="M365 52v3m0 0q-3 4-6 0m6 0q3 4 6 0"
+      fill="none" stroke="#654532" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M350 48l-6-1m6 4l-5 1m35-4l6-1m-6 4l5 1"
+      fill="none" stroke="#79573D" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M378 71h9l6 6v7" fill="none" stroke="#8FC0F3" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="370" y="67" width="12" height="10" rx="3" fill="#344D65" stroke="#102135" stroke-width="1.5"/>
+    <circle cx="376" cy="72" r="2" fill="#B1E3DD"/>
+    <path d="M357 73c3 2 6 2 12-1 4-2 6 2 3 5-5 5-11 6-16 3"
+      fill="#BD8C67" stroke="#102135" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <rect x="0.5" y="0.5" width="419" height="93" rx="13.5" fill="none" stroke="#64809B"/>
+</svg>

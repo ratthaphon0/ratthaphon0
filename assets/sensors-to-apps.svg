@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="94" viewBox="0 0 420 94" role="img" aria-labelledby="title">
-  <title id="title">From sensors to apps</title>
+  <title id="title">From imagination</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .typing-mask, .cursor { animation: type-in 1.6s steps(20, end) both; }
+      .typing-mask, .cursor { animation: type-in 1.6s steps(16, end) both; }
     }
     @keyframes type-in {
-      from { transform: translateX(-245px); }
+      from { transform: translateX(-200px); }
       to { transform: translateX(0); }
     }
   </style>
   <defs>
     <clipPath id="typed">
-      <rect class="typing-mask" x="45" y="25" width="246" height="46"/>
+      <rect class="typing-mask" x="45" y="25" width="200" height="46"/>
     </clipPath>
     <clipPath id="window">
       <rect x="1" y="1" width="418" height="92" rx="13"/>
@@ -22,9 +22,9 @@
     <path fill="#1C3145" d="M307 0h113v94H307z"/>
     <path stroke="#45617C" d="M307.5 0v94"/>
     <path d="M21 42l6 5-6 5" fill="none" stroke="#8FC0F3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="45" y="55" textLength="240" lengthAdjust="spacingAndGlyphs" clip-path="url(#typed)"
-      fill="#F2F7FC" font-family="ui-monospace, DejaVu Sans Mono, monospace" font-size="21" font-weight="600">From sensors to apps</text>
-    <rect class="cursor" x="291" y="39" width="3" height="18" rx="1" fill="#8FC0F3"/>
+    <text x="45" y="55" textLength="195" lengthAdjust="spacingAndGlyphs" clip-path="url(#typed)"
+      fill="#F2F7FC" font-family="ui-monospace, DejaVu Sans Mono, monospace" font-size="21" font-weight="600">From imagination</text>
+    <rect class="cursor" x="245" y="39" width="3" height="18" rx="1" fill="#8FC0F3"/>
 
     <!-- Water, probe, and an original otter mascot for the field projects. -->
     <path d="M314 72h18m-11 9h22m44-7h23m-16 9h13M394 21h10m-5-5v10"

@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-**I build backend services and Flutter apps, often for projects that start with a camera or sensor.**
+**I train computer vision models and build backend APIs.** Caregivers can review fall alerts in the Flutter app I built for AFD-Care. I also worked on registration payments for IWEAYR-20, an international conference.
 
 I study Digital Science and Technology at Kasetsart University, Sriracha Campus (**3.90/4.00**). I’m seeking a Backend / Software Engineering Co-op.
 
@@ -62,7 +62,7 @@ The screenshot documents the prototype interface. Independent results for offlin
 
 <p>
   <picture>
-    <img src="./assets/kuconfer-iweayr-home.webp" width="1280" alt="Official IWEAYR-20 homepage showing the workshop name, 19–22 January 2027 dates and Bangsaen Heritage Hotel venue" loading="lazy">
+    <img src="./assets/kuconfer-iweayr-cover.webp" width="1100" alt="KuConfer project cover with a screenshot of the official IWEAYR-20 conference website" loading="lazy">
   </picture>
 </p>
 

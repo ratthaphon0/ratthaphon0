@@ -1,4 +1,4 @@
-<h1><img src="./assets/profile-cover.webp" width="1320" alt="Ratthaphon Khan — Backend, Flutter &amp; Applied AI"></h1>
+<p><picture><img src="./assets/profile-cover.webp" width="1320" alt="Ratthaphon Khan — Backend, Flutter &amp; Applied AI"></picture></p>
 
 <p>
   <picture>
@@ -24,9 +24,9 @@ I study Digital Science and Technology at Kasetsart University, Sriracha Campus 
   </picture>
 </p>
 
-## Selected work
+### Selected work
 
-### AFD-Care
+#### AFD-Care
 
 **Fall detection and caregiver alerts**
 
@@ -56,11 +56,17 @@ The screenshot documents the prototype interface. Independent results for offlin
   </picture>
 </p>
 
-### KuConfer · IWEAYR-20
+#### KuConfer · IWEAYR-20
 
 **Conference website · 19–22 January 2027**
 
-I built API integrations and health checks, configured backend services, and documented the staging setup for the team.
+<p>
+  <picture>
+    <img src="./assets/kuconfer-iweayr-home.webp" width="1280" alt="Official IWEAYR-20 homepage showing the workshop name, 19–22 January 2027 dates and Bangsaen Heritage Hotel venue" loading="lazy">
+  </picture>
+</p>
+
+I worked on the **payment flow** and **backend APIs**, and optimized **frontend performance**. I also added health checks, configured backend services, and documented the staging setup for the team.
 
 <p>
   <a href="https://iweayr.sci.src.ku.ac.th/"><img src="./assets/buttons/conference.png" width="167" height="28" alt="Conference site for IWEAYR-20"></a>
@@ -73,7 +79,7 @@ I built API integrations and health checks, configured backend services, and doc
   </picture>
 </p>
 
-### Matchanu
+#### Matchanu
 
 **First place · KU Innovation Contest, November 2026**
 
@@ -93,7 +99,7 @@ Our team built Matchanu to measure dissolved oxygen, pH, temperature and turbidi
   </picture>
 </p>
 
-### SmartSign
+#### SmartSign
 
 **National finalist · Startup Thailand League 2026**
 
@@ -112,7 +118,7 @@ Our team built an AI sign language interpreter that turns text or speech into si
   </picture>
 </p>
 
-### Duriya
+#### Duriya
 
 **Thai music practice with feedback on notes and rhythm**
 
@@ -131,9 +137,9 @@ I helped build a Flutter prototype for Thai music students. It sends recorded WA
   </picture>
 </p>
 
-## Browse the code
+### Browse the code
 
-### Smart Canteen
+#### Smart Canteen
 
 A seat-occupancy detection prototype with a React dashboard, FastAPI backend and YOLOv8 detector.
 
@@ -143,7 +149,7 @@ A seat-occupancy detection prototype with a React dashboard, FastAPI backend and
 
 <p><picture><img src="./assets/dividers/entry.png" width="218" height="8" alt=""></picture></p>
 
-### Thai Tourism Dashboard
+#### Thai Tourism Dashboard
 
 An interactive view of hotel occupancy across Thailand’s 77 provinces from 2019 to 2023.
 
@@ -154,7 +160,7 @@ An interactive view of hotel occupancy across Thailand’s 77 provinces from 201
 
 <p><picture><img src="./assets/dividers/entry.png" width="218" height="8" alt=""></picture></p>
 
-### AsixfShop
+#### AsixfShop
 
 A PHP and MySQL storefront with a cart, checkout and product management.
 
@@ -164,7 +170,7 @@ A PHP and MySQL storefront with a cart, checkout and product management.
 
 <p><picture><img src="./assets/dividers/entry.png" width="218" height="8" alt=""></picture></p>
 
-### Portfolio site
+#### Portfolio site
 
 Source for the site and project write-ups.
 
@@ -179,7 +185,7 @@ Source for the site and project write-ups.
   </picture>
 </p>
 
-## Tools I use
+### Tools I use
 
 <!-- Tool artwork from Devicon and theSVG. SQL and Orange Pi use database and board symbols. -->
 
@@ -231,7 +237,7 @@ Source for the site and project write-ups.
   </picture>
 </p>
 
-## GitHub activity
+### GitHub activity
 
 <p>
   <a href="https://github.com/ratthaphon0?tab=overview&amp;from=2026-01-01&amp;to=2026-11-26"><img src="./assets/buttons/contributions.png" width="224" height="28" alt="Contribution calendar for January–November 2026"></a>
